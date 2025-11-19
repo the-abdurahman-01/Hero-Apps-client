@@ -34,7 +34,7 @@ const limit = 10;
     
   }
   
-const handleSearch = (e){
+const handleSearch = (e)=>{
   setSearchText(e.target.value)
 }
 
